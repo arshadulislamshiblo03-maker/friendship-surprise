@@ -1,0 +1,319 @@
+/* ========= Google Font ========= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ff7eb3,#8e9eff,#7afcff);
+    background-size:300% 300%;
+    animation:bgMove 10s ease infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* ========= Glass Card ========= */
+
+.glass-card{
+
+    width:90%;
+    max-width:520px;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+}
+
+/* ========= Heading ========= */
+
+h1{
+
+    color:white;
+
+    font-size:2.2rem;
+
+    margin:10px 0;
+
+}
+
+h2{
+
+    color:#fff;
+
+    margin-bottom:20px;
+
+}
+
+h3{
+
+    color:white;
+
+}
+
+p{
+
+    color:white;
+
+    line-height:1.7;
+
+}
+
+/* ========= Gift ========= */
+
+.gift-container{
+
+    margin-top:40px;
+
+}
+
+.gift-box{
+
+    width:160px;
+
+    height:160px;
+
+    margin:auto;
+
+    position:relative;
+
+    cursor:pointer;
+
+    transition:.5s;
+
+}
+
+.gift-box:hover{
+
+    transform:scale(1.06);
+
+}
+
+/* Body */
+
+.gift-body{
+
+    width:160px;
+
+    height:105px;
+
+    background:#ff4f87;
+
+    position:absolute;
+
+    bottom:0;
+
+    border-radius:0 0 12px 12px;
+
+}
+
+/* Lid */
+
+.gift-lid{
+
+    width:170px;
+
+    height:35px;
+
+    background:#ff2d6f;
+
+    position:absolute;
+
+    top:20px;
+
+    left:-5px;
+
+    border-radius:8px;
+
+    transition:1s;
+
+    transform-origin:left bottom;
+
+}
+
+/* Ribbon */
+
+.gift-ribbon-v{
+
+    width:18px;
+
+    height:160px;
+
+    background:#ffe066;
+
+    position:absolute;
+
+    left:71px;
+
+}
+
+.gift-ribbon-h{
+
+    width:170px;
+
+    height:18px;
+
+    background:#ffe066;
+
+    position:absolute;
+
+    top:58px;
+
+    left:-5px;
+
+}
+
+.tap-text{
+
+    margin-top:25px;
+
+    font-size:20px;
+
+    animation:blink 1.2s infinite;
+
+}
+
+@keyframes blink{
+
+    50%{
+
+        opacity:.3;
+
+    }
+
+}
+
+/* Open Animation */
+
+.open .gift-lid{
+
+    transform:rotate(-125deg);
+
+}
+
+/* Surprise */
+
+.hidden{
+
+    display:none;
+
+}
+
+.message-card{
+
+    animation:fade 1s;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Teddy */
+
+.teddy{
+
+    font-size:90px;
+
+    animation:bounce 1.4s infinite;
+
+}
+
+@keyframes bounce{
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+}
+
+/* Button */
+
+button{
+
+    margin-top:25px;
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff2d6f;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.4s;
+
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+h1{
+
+font-size:30px;
+
+}
+
+.glass-card{
+
+padding:25px;
+
+}
+
+.gift-box{
+
+transform:scale(.85);
+
+}
+
+}
